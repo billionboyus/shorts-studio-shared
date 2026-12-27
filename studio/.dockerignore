@@ -1,0 +1,9 @@
+**/.git
+**/node_modules
+**/.env*
+**/.next
+**/*.tsbuildinfo
+**/*.pem
+**/*.key
+**/.DS_Store
+data

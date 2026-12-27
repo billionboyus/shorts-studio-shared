@@ -1,0 +1,50 @@
+# Secrets
+.env*
+!.env.example
+*.pem
+*.key
+**/.secrets/
+client_secret*.json
+token*.json
+.claude/settings.local.json
+
+# Videos and footage-derived media
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.m4a
+*.mp3
+channel-shorts/videos/**/*.wav
+channel-shorts/videos/**/*.jpg
+channel-shorts/videos/**/*.png
+analysis/**/*.jpg
+analysis/**/*.png
+analysis/swiperadar/videos/
+
+# Models (download again; see channel-shorts/README.md)
+channel-shorts/models/
+
+# Local clutter
+.DS_Store
+__pycache__/
+*.pyc
+
+# Cine Vault sound study downloads
+analysis/cinevault/sound/videos/
+
+# render_cinevault.py: upscaled clips reused when only the text changes
+.clip-cache/
+
+# Downloads in progress, Studio's local scratch and package cache
+*.part
+studio/.cache/
+studio/.local/
+
+# Free music beds (large WAVs; download again, credits in sounds/index.json)
+channel-shorts/sounds/music/*.wav
+
+# yt-dlp metadata (visitor cookies, signed media URLs, commenters' names), render logs, built helpers
+*.info.json
+render.log
+channel-shorts/tools/.bin/

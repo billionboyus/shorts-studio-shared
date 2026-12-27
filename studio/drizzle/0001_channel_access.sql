@@ -1,0 +1,1 @@
+ALTER TABLE `channels` ADD `access` text DEFAULT 'read' NOT NULL;

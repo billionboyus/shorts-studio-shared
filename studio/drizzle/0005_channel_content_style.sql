@@ -1,0 +1,1 @@
+ALTER TABLE `channels` ADD `content_style` text DEFAULT '' NOT NULL;

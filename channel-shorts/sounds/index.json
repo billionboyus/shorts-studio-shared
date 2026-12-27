@@ -1,0 +1,1836 @@
+{
+  "pop1.wav": {
+    "what": "soft blip, a picture arriving (pop1-3 rotate automatically)",
+    "group": "core",
+    "seconds": 0.09,
+    "source": "tools/make_sfx.py (synthesized)"
+  },
+  "pop2.wav": {
+    "what": "soft blip, a picture arriving",
+    "group": "core",
+    "seconds": 0.09,
+    "source": "tools/make_sfx.py (synthesized)"
+  },
+  "pop3.wav": {
+    "what": "soft blip, a picture arriving",
+    "group": "core",
+    "seconds": 0.09,
+    "source": "tools/make_sfx.py (synthesized)"
+  },
+  "tick.wav": {
+    "what": "tiny click, a highlighted word or the meter needle moving",
+    "group": "core",
+    "seconds": 0.03,
+    "source": "tools/make_sfx.py (synthesized)"
+  },
+  "whoosh.wav": {
+    "what": "air sweep, a full-screen picture or host change",
+    "group": "core",
+    "seconds": 0.42,
+    "source": "tools/make_sfx.py (synthesized)"
+  },
+  "thud.wav": {
+    "what": "low soft hit, impacts, a year, the red cross",
+    "group": "core",
+    "seconds": 0.35,
+    "source": "tools/make_sfx.py (synthesized)"
+  },
+  "boom.wav": {
+    "what": "deep hit with a tail, titles and reveals",
+    "group": "core",
+    "seconds": 1.6,
+    "source": "tools/make_sfx.py (synthesized)"
+  },
+  "riser.wav": {
+    "what": "build-up that stops on a stamp",
+    "group": "core",
+    "seconds": 1.6,
+    "source": "tools/make_sfx.py (synthesized)"
+  },
+  "scribble.wav": {
+    "what": "marker stroke, a drawn arrow or branch",
+    "group": "core",
+    "seconds": 0.45,
+    "source": "tools/make_sfx.py (synthesized)"
+  },
+  "shimmer.wav": {
+    "what": "soft bright swell, a calm reveal",
+    "group": "core",
+    "seconds": 1.2,
+    "source": "tools/make_sfx.py (synthesized)"
+  },
+  "ding.wav": {
+    "what": "bright bell, a point proven or a right answer (by name only: \"sfx\": \"ding\")",
+    "group": "core",
+    "seconds": 0.9,
+    "source": "tools/make_sfx.py (synthesized)"
+  },
+  "buzz.wav": {
+    "what": "wrong-answer buzzer, a claim knocked down (by name only)",
+    "group": "core",
+    "seconds": 0.45,
+    "source": "tools/make_sfx.py (synthesized)"
+  },
+  "clank.wav": {
+    "what": "hammer on metal (by name only)",
+    "group": "core",
+    "seconds": 0.7,
+    "source": "tools/make_sfx.py (synthesized)"
+  },
+  "scratch.wav": {
+    "what": "record scratch, a 'wait, what' stop (by name only)",
+    "group": "core",
+    "seconds": 0.38,
+    "source": "tools/make_sfx.py (synthesized)"
+  },
+  "gta_respect.wav": {
+    "what": "GTA San Andreas 'Respect +' jingle, earning respect",
+    "group": "game",
+    "seconds": 5.0,
+    "source": "https://www.myinstants.com/media/sounds/gta-san-andreas-abertura-oficial.mp3"
+  },
+  "whip_crack.wav": {
+    "what": "whip crack, bossing someone around",
+    "group": "impact",
+    "seconds": 0.99,
+    "source": "https://www.myinstants.com/media/sounds/crack_the_whip.mp3"
+  },
+  "windows_error.wav": {
+    "what": "Windows error chime, something broke",
+    "group": "alert_ui",
+    "seconds": 0.83,
+    "source": "https://www.myinstants.com/media/sounds/windows-error-sound_9PcNR0C.mp3"
+  },
+  "chipmunk_laugh.wav": {
+    "what": "high-pitched chipmunk laugh",
+    "group": "cartoon",
+    "seconds": 1.91,
+    "source": "https://www.myinstants.com/media/sounds/funny_82hiegE.mp3"
+  },
+  "record_scratch_funny.wav": {
+    "what": "record scratch stop, 'hold on' freeze frame",
+    "group": "transition",
+    "seconds": 0.77,
+    "source": "https://www.myinstants.com/media/sounds/record-scratch_iHoP6I8.mp3"
+  },
+  "boxing_bell.wav": {
+    "what": "boxing ring bell, a fight starts or ends",
+    "group": "impact",
+    "seconds": 4.0,
+    "source": "https://www.myinstants.com/media/sounds/boxing-bell.mp3"
+  },
+  "yooo.wav": {
+    "what": "drawn-out 'yoooo', hype or disbelief",
+    "group": "reaction_voice",
+    "seconds": 2.57,
+    "source": "https://www.myinstants.com/media/sounds/yooooooooooooooooooooooooo_4_objp8XX.mp3"
+  },
+  "help_help_me.wav": {
+    "what": "voice crying 'help, help me'",
+    "group": "reaction_voice",
+    "seconds": 5.0,
+    "source": "https://www.myinstants.com/media/sounds/help-help-me.mp3"
+  },
+  "here_we_go_again.wav": {
+    "what": "CJ 'ah sh*t, here we go again' (one swear word), same trouble returning",
+    "group": "reaction_voice",
+    "seconds": 3.08,
+    "source": "https://www.myinstants.com/media/sounds/gta-san-andreas-ah-shit-here-we-go-again.mp3"
+  },
+  "naruto_sad_song.wav": {
+    "what": "Naruto sad flute theme, mock tragedy",
+    "group": "music_sting",
+    "seconds": 6.0,
+    "source": "https://www.myinstants.com/media/sounds/naruto-sad-music-instant.mp3"
+  },
+  "fortnite_chest.wav": {
+    "what": "Fortnite chest opening shimmer, loot or reward",
+    "group": "game",
+    "seconds": 5.0,
+    "source": "https://www.myinstants.com/media/sounds/fortnite.mp3"
+  },
+  "three_two_one_go.wav": {
+    "what": "countdown '3, 2, 1, go'",
+    "group": "reaction_voice",
+    "seconds": 4.09,
+    "source": "https://www.myinstants.com/media/sounds/3-2-1-go-green-screen-footage-2xoehcl8evq.mp3"
+  },
+  "majora_clocktower_bell.wav": {
+    "what": "Majora's Mask clock tower bell, doom approaching",
+    "group": "suspense",
+    "seconds": 4.32,
+    "source": "https://www.myinstants.com/media/sounds/mm_clocktower_bell.mp3"
+  },
+  "switch_click.wav": {
+    "what": "Nintendo Switch click snap",
+    "group": "alert_ui",
+    "seconds": 0.26,
+    "source": "https://www.myinstants.com/media/sounds/switch-sound.mp3"
+  },
+  "youtube_bell.wav": {
+    "what": "YouTube subscribe click and bell",
+    "group": "alert_ui",
+    "seconds": 4.0,
+    "source": "https://www.myinstants.com/media/sounds/youtube-subscribe-and-like-bell-sound.mp3"
+  },
+  "slap_ohhh.wav": {
+    "what": "slap followed by a crowd 'ohhh'",
+    "group": "impact",
+    "seconds": 1.04,
+    "source": "https://www.myinstants.com/media/sounds/slap-ohhh.mp3"
+  },
+  "minecraft_cave_sound.wav": {
+    "what": "Minecraft eerie cave 'train whistle' ambience",
+    "group": "suspense",
+    "seconds": 2.68,
+    "source": "https://www.myinstants.com/media/sounds/minecraft-train-whistle-cave-sound.mp3"
+  },
+  "minecraft_rare_achievement.wav": {
+    "what": "Minecraft challenge-complete fanfare, rare win",
+    "group": "game",
+    "seconds": 5.0,
+    "source": "https://www.myinstants.com/media/sounds/minecraft-rare-achievement.mp3"
+  },
+  "among_us_sus.wav": {
+    "what": "Among Us suspicious sting",
+    "group": "game",
+    "seconds": 4.13,
+    "source": "https://www.myinstants.com/media/sounds/53b1bab6-a8c3-4a1a-82db-7110ce1c29ef_6KNDGWD.mp3"
+  },
+  "damn_kevin_hart.wav": {
+    "what": "Kevin Hart 'daaamn'",
+    "group": "reaction_voice",
+    "seconds": 0.41,
+    "source": "https://www.myinstants.com/media/sounds/damn-kevin-hart.mp3"
+  },
+  "camera_shutter.wav": {
+    "what": "camera shutter click, snapshot or freeze frame",
+    "group": "alert_ui",
+    "seconds": 0.37,
+    "source": "https://www.myinstants.com/media/sounds/camera_RoEAelf.mp3"
+  },
+  "ussr_anthem.wav": {
+    "what": "Soviet anthem opening, 'our' moment",
+    "group": "music_sting",
+    "seconds": 6.0,
+    "source": "https://www.myinstants.com/media/sounds/ussr-anthem-short2.mp3"
+  },
+  "gta_mission_passed.wav": {
+    "what": "GTA San Andreas mission passed jingle, a win",
+    "group": "game",
+    "seconds": 6.0,
+    "source": "https://www.myinstants.com/media/sounds/gta-san-andreas-mission-complete-sound-hq.mp3"
+  },
+  "super_mario_theme.wav": {
+    "what": "Super Mario Bros overworld theme opening",
+    "group": "music_sting",
+    "seconds": 6.0,
+    "source": "https://www.myinstants.com/media/sounds/super-mario-bros-music.mp3"
+  },
+  "cantina_band.wav": {
+    "what": "Star Wars cantina band tune, goofy scene",
+    "group": "music_sting",
+    "seconds": 6.0,
+    "source": "https://www.myinstants.com/media/sounds/cantina-band.mp3"
+  },
+  "horse_neigh.wav": {
+    "what": "horse neigh",
+    "group": "cartoon",
+    "seconds": 1.9,
+    "source": "https://www.myinstants.com/media/sounds/horse-neighing-sound-effect.mp3"
+  },
+  "titanic_flute_fail.wav": {
+    "what": "badly played Titanic flute, pathetic failure",
+    "group": "fail",
+    "seconds": 6.0,
+    "source": "https://www.myinstants.com/media/sounds/titanic-flute-sad.mp3"
+  },
+  "fbi_open_the_door.wav": {
+    "what": "shouted 'FBI, open the door!'",
+    "group": "reaction_voice",
+    "seconds": 4.25,
+    "source": "https://www.myinstants.com/media/sounds/fbi-open-the-door.mp3"
+  },
+  "exclamation_alert.wav": {
+    "what": "sharp '!' alert sting",
+    "group": "alert_ui",
+    "seconds": 1.09,
+    "source": "https://www.myinstants.com/media/sounds/exclamation-sound-effect.mp3"
+  },
+  "are_you_serious_right_now_bro.wav": {
+    "what": "'are you serious right now bro'",
+    "group": "reaction_voice",
+    "seconds": 1.46,
+    "source": "https://www.myinstants.com/media/sounds/are-you-serious-right-neow-bro.mp3"
+  },
+  "shrek_oh_hello_there.wav": {
+    "what": "Shrek 'oh, hello there'",
+    "group": "reaction_voice",
+    "seconds": 2.8,
+    "source": "https://www.myinstants.com/media/sounds/shrek-oh-hello-there_nhnoZHY.mp3"
+  },
+  "tv_static.wav": {
+    "what": "TV static burst, channel change or glitch",
+    "group": "transition",
+    "seconds": 3.0,
+    "source": "https://www.myinstants.com/media/sounds/static.mp3"
+  },
+  "taps_bugle.wav": {
+    "what": "military 'Taps' bugle, mock funeral",
+    "group": "fail",
+    "seconds": 6.0,
+    "source": "https://www.myinstants.com/media/sounds/taps.mp3"
+  },
+  "wait_what_voice.wav": {
+    "what": "voice saying 'wait, what?!'",
+    "group": "reaction_voice",
+    "seconds": 0.88,
+    "source": "https://www.myinstants.com/media/sounds/wait-what.mp3"
+  },
+  "leeroy_jenkins.wav": {
+    "what": "'Leeeeroy Jenkins!' battle cry, charging in recklessly",
+    "group": "reaction_voice",
+    "seconds": 4.46,
+    "source": "https://www.myinstants.com/media/sounds/leroy.swf.mp3"
+  },
+  "megalovania.wav": {
+    "what": "Undertale Megalovania opening notes",
+    "group": "music_sting",
+    "seconds": 5.0,
+    "source": "https://www.myinstants.com/media/sounds/megalovania.mp3"
+  },
+  "santa_ho_ho_ho.wav": {
+    "what": "Santa 'ho ho ho'",
+    "group": "reaction_voice",
+    "seconds": 1.67,
+    "source": "https://www.myinstants.com/media/sounds/santa-clause-ho-ho-ho-sound-effect-professional-and-free-mp3cut.mp3"
+  },
+  "pull_up_alarm.wav": {
+    "what": "cockpit 'terrain, pull up' alarm, about to crash",
+    "group": "alert_ui",
+    "seconds": 5.0,
+    "source": "https://www.myinstants.com/media/sounds/terrain-pull-up-airplane-alarm.mp3"
+  },
+  "thats_what_she_said.wav": {
+    "what": "Michael Scott 'that's what she said'",
+    "group": "reaction_voice",
+    "seconds": 0.85,
+    "source": "https://www.myinstants.com/media/sounds/thats-what-she-said.mp3"
+  },
+  "trump_wrong.wav": {
+    "what": "Trump 'wrong!' interruption",
+    "group": "reaction_voice",
+    "seconds": 0.59,
+    "source": "https://www.myinstants.com/media/sounds/donald-trump-wrong-sound-effect.mp3"
+  },
+  "price_is_right_fail_horn.wav": {
+    "what": "Price Is Right losing horns, classic fail",
+    "group": "fail",
+    "seconds": 4.5,
+    "source": "https://www.myinstants.com/media/sounds/thepriceisright-loserhorns.mp3"
+  },
+  "aw_so_cute.wav": {
+    "what": "'aw, so cute'",
+    "group": "reaction_voice",
+    "seconds": 4.0,
+    "source": "https://www.myinstants.com/media/sounds/aw-so-cute.mp3"
+  },
+  "rasengan.wav": {
+    "what": "Naruto Rasengan charge and hit",
+    "group": "impact",
+    "seconds": 2.33,
+    "source": "https://www.myinstants.com/media/sounds/naruto-rasenganshippuden-mp3cut.mp3"
+  },
+  "cs_c4_explosion.wav": {
+    "what": "Counter-Strike C4 beeps and explosion",
+    "group": "impact",
+    "seconds": 6.0,
+    "source": "https://www.myinstants.com/media/sounds/counter-strike-c4-sound.mp3"
+  },
+  "oh_my_god_bro_hell_nah.wav": {
+    "what": "'oh my god bro, ah hell nah'",
+    "group": "reaction_voice",
+    "seconds": 3.0,
+    "source": "https://www.myinstants.com/media/sounds/oh-my-god-bro-ah-hell-nah.mp3"
+  },
+  "boom_headshot.wav": {
+    "what": "'Boom! Headshot!' gamer shout",
+    "group": "reaction_voice",
+    "seconds": 1.29,
+    "source": "https://www.myinstants.com/media/sounds/boomheadshot.swf.mp3"
+  },
+  "hell_yeah_stone_cold.wav": {
+    "what": "Stone Cold 'hell yeah'",
+    "group": "reaction_voice",
+    "seconds": 4.0,
+    "source": "https://www.myinstants.com/media/sounds/y2mate-mp3cut_KFr5Pf9.mp3"
+  },
+  "whoosh_clean.wav": {
+    "what": "clean fast whoosh",
+    "group": "transition",
+    "seconds": 0.44,
+    "source": "https://www.myinstants.com/media/sounds/whoosh-clean.mp3"
+  },
+  "whos_that_pokemon.wav": {
+    "what": "'Who's that Pokemon?' jingle, mystery reveal",
+    "group": "reaction_voice",
+    "seconds": 4.19,
+    "source": "https://www.myinstants.com/media/sounds/whos-that-pokemon_.mp3"
+  },
+  "i_like_turtles.wav": {
+    "what": "zombie kid 'I like turtles', random answer",
+    "group": "reaction_voice",
+    "seconds": 1.32,
+    "source": "https://www.myinstants.com/media/sounds/i-like-turtles-zombie-kid-meme-mp3.mp3"
+  },
+  "dog_bark_deep.wav": {
+    "what": "deep dog bark",
+    "group": "cartoon",
+    "seconds": 0.6,
+    "source": "https://www.myinstants.com/media/sounds/deepbark.mp3"
+  },
+  "fbi_open_up_explosion.wav": {
+    "what": "'FBI open up!' then door blast",
+    "group": "impact",
+    "seconds": 6.0,
+    "source": "https://www.myinstants.com/media/sounds/fbi-open-up_dwLhIFf.mp3"
+  },
+  "electricity_charge.wav": {
+    "what": "electric charge-up buzz, powering up",
+    "group": "transition",
+    "seconds": 1.15,
+    "source": "https://www.myinstants.com/media/sounds/electricity-charge-sound-effect.mp3"
+  },
+  "backrooms_entity.wav": {
+    "what": "Backrooms entity screech, horror",
+    "group": "suspense",
+    "seconds": 5.0,
+    "source": "https://www.myinstants.com/media/sounds/backrooms-entity-sound.mp3"
+  },
+  "twilight_zone.wav": {
+    "what": "Twilight Zone theme notes, something weird is going on",
+    "group": "suspense",
+    "seconds": 3.64,
+    "source": "https://www.myinstants.com/media/sounds/twltzone.mp3"
+  },
+  "wow_owen_wilson.wav": {
+    "what": "Owen Wilson 'wow'",
+    "group": "reaction_voice",
+    "seconds": 0.8,
+    "source": "https://www.myinstants.com/media/sounds/wao.mp3"
+  },
+  "spanish_flea.wav": {
+    "what": "Spanish Flea jaunty tune, awkward waiting",
+    "group": "music_sting",
+    "seconds": 6.0,
+    "source": "https://www.myinstants.com/media/sounds/spanish-flea-herb-alpert22.mp3"
+  },
+  "game_over_yeah.wav": {
+    "what": "Sega Rally 'Game over, yeah!'",
+    "group": "game",
+    "seconds": 5.0,
+    "source": "https://www.myinstants.com/media/sounds/sega-rally-15-game-over-yeah1.mp3"
+  },
+  "gun_load_and_shot.wav": {
+    "what": "gun cocking then a shot",
+    "group": "impact",
+    "seconds": 3.37,
+    "source": "https://www.myinstants.com/media/sounds/gun-load-and-shot.mp3"
+  },
+  "slack_message.wav": {
+    "what": "Slack new-message knock",
+    "group": "alert_ui",
+    "seconds": 0.68,
+    "source": "https://www.myinstants.com/media/sounds/slack-new-message-sound-ui-sounds.mp3"
+  },
+  "backrooms_hum.wav": {
+    "what": "Backrooms fluorescent hum, uneasy empty place",
+    "group": "suspense",
+    "seconds": 5.72,
+    "source": "https://www.myinstants.com/media/sounds/backrooms-sound.mp3"
+  },
+  "man_crying.wav": {
+    "what": "man sobbing, over-the-top sadness",
+    "group": "fail",
+    "seconds": 5.0,
+    "source": "https://www.myinstants.com/media/sounds/man-crying.mp3"
+  },
+  "vine_boom.wav": {
+    "what": "Vine boom, the standard meme reveal thud",
+    "group": "impact",
+    "seconds": 1.18,
+    "source": "https://www.myinstants.com/media/sounds/vine-boom.mp3"
+  },
+  "faaah.wav": {
+    "what": "'faaah' shout meme, exaggerated pain or shock",
+    "group": "reaction_voice",
+    "seconds": 1.83,
+    "source": "https://www.myinstants.com/media/sounds/faaah.mp3"
+  },
+  "anime_wow.wav": {
+    "what": "anime girl 'wow', admiring",
+    "group": "reaction_voice",
+    "seconds": 3.0,
+    "source": "https://www.myinstants.com/media/sounds/anime-wow-sound-effect.mp3"
+  },
+  "rizz_sound.wav": {
+    "what": "smooth 'rizz' sting, someone being charming",
+    "group": "music_sting",
+    "seconds": 1.46,
+    "source": "https://www.myinstants.com/media/sounds/rizz-sound-effect.mp3"
+  },
+  "dexter_meme.wav": {
+    "what": "Dexter theme sting, sinister realisation",
+    "group": "music_sting",
+    "seconds": 6.0,
+    "source": "https://www.myinstants.com/media/sounds/dexter-meme.mp3"
+  },
+  "among_us_role_reveal.wav": {
+    "what": "Among Us role reveal hit, dramatic reveal",
+    "group": "game",
+    "seconds": 4.04,
+    "source": "https://www.myinstants.com/media/sounds/among-us-role-reveal-sound.mp3"
+  },
+  "capcut_explosion.wav": {
+    "what": "CapCut stock explosion",
+    "group": "impact",
+    "seconds": 2.41,
+    "source": "https://www.myinstants.com/media/sounds/capcut-explosion-sound.mp3"
+  },
+  "bruh.wav": {
+    "what": "classic 'bruh', deadpan disappointment",
+    "group": "reaction_voice",
+    "seconds": 0.58,
+    "source": "https://www.myinstants.com/media/sounds/movie_1.mp3"
+  },
+  "apple_pay.wav": {
+    "what": "Apple Pay success ding, money spent",
+    "group": "alert_ui",
+    "seconds": 0.76,
+    "source": "https://www.myinstants.com/media/sounds/applepay.mp3"
+  },
+  "spongebob_fail.wav": {
+    "what": "SpongeBob descending fail tune",
+    "group": "fail",
+    "seconds": 3.37,
+    "source": "https://www.myinstants.com/media/sounds/spongebob-fail.mp3"
+  },
+  "shocked_sound.wav": {
+    "what": "dramatic shocked sting",
+    "group": "suspense",
+    "seconds": 1.19,
+    "source": "https://www.myinstants.com/media/sounds/shocked-sound-effect.mp3"
+  },
+  "ding_meme.wav": {
+    "what": "clean single ding, idea or correct",
+    "group": "alert_ui",
+    "seconds": 1.25,
+    "source": "https://www.myinstants.com/media/sounds/ding-sound-effect_2.mp3"
+  },
+  "huh_cat.wav": {
+    "what": "cat 'huh?', confusion",
+    "group": "reaction_voice",
+    "seconds": 0.3,
+    "source": "https://www.myinstants.com/media/sounds/huh-cat-meme.mp3"
+  },
+  "chicken_scream.wav": {
+    "what": "chicken screaming, panic",
+    "group": "cartoon",
+    "seconds": 4.0,
+    "source": "https://www.myinstants.com/media/sounds/chicken-on-tree-screaming.mp3"
+  },
+  "wrong_answer_buzzer.wav": {
+    "what": "game-show wrong-answer buzzer",
+    "group": "fail",
+    "seconds": 1.1,
+    "source": "https://www.myinstants.com/media/sounds/wrong-answer-sound-effect.mp3"
+  },
+  "bone_crack.wav": {
+    "what": "bone crack, painful hit",
+    "group": "impact",
+    "seconds": 0.84,
+    "source": "https://www.myinstants.com/media/sounds/bone-crack.mp3"
+  },
+  "undertaker_bell.wav": {
+    "what": "Undertaker funeral bell toll, doom arriving",
+    "group": "suspense",
+    "seconds": 3.61,
+    "source": "https://www.myinstants.com/media/sounds/undertakers-bell_2UwFCIe.mp3"
+  },
+  "punch.wav": {
+    "what": "arcade punch hit",
+    "group": "impact",
+    "seconds": 0.58,
+    "source": "https://www.myinstants.com/media/sounds/punch-gaming-sound-effect-hd_RzlG1GE.mp3"
+  },
+  "metal_gear_alert.wav": {
+    "what": "Metal Gear Solid '!' alert, spotted",
+    "group": "game",
+    "seconds": 1.13,
+    "source": "https://www.myinstants.com/media/sounds/metal-gear-alert-sound-effect_XKoHReZ.mp3"
+  },
+  "sad_violin.wav": {
+    "what": "sad violin, mock sympathy",
+    "group": "fail",
+    "seconds": 4.48,
+    "source": "https://www.myinstants.com/media/sounds/meme-violin-sad-violin.mp3"
+  },
+  "smoke_detector_beep.wav": {
+    "what": "low-battery smoke detector chirp",
+    "group": "alert_ui",
+    "seconds": 0.57,
+    "source": "https://www.myinstants.com/media/sounds/smoke-detector-beep.mp3"
+  },
+  "kids_yay.wav": {
+    "what": "children cheering 'yaaay'",
+    "group": "reaction_voice",
+    "seconds": 3.97,
+    "source": "https://www.myinstants.com/media/sounds/kids-saying-yay-sound-effect_3.mp3"
+  },
+  "metal_pipe_clang.wav": {
+    "what": "metal pipe falling clang, sudden loud fail",
+    "group": "impact",
+    "seconds": 2.62,
+    "source": "https://www.myinstants.com/media/sounds/metal-pipe-clang.mp3"
+  },
+  "michael_jackson_hee_hee.wav": {
+    "what": "Michael Jackson 'hee hee'",
+    "group": "reaction_voice",
+    "seconds": 0.92,
+    "source": "https://www.myinstants.com/media/sounds/michael-jackson-hee-hee.mp3"
+  },
+  "meow.wav": {
+    "what": "cute cat meow",
+    "group": "cartoon",
+    "seconds": 1.26,
+    "source": "https://www.myinstants.com/media/sounds/m-e-o-w.mp3"
+  },
+  "cat_laugh.wav": {
+    "what": "laughing cat meme",
+    "group": "cartoon",
+    "seconds": 3.28,
+    "source": "https://www.myinstants.com/media/sounds/cat-laugh-meme-1.mp3"
+  },
+  "credits_meme.wav": {
+    "what": "end-credits meme tune (myinstants title: 'meme de creditos finales'), cut to credits after a fail",
+    "group": "music_sting",
+    "seconds": 6.0,
+    "source": "https://www.myinstants.com/media/sounds/meme-de-creditos-finales_qHtIjyQ.mp3"
+  },
+  "dun_dun_dun.wav": {
+    "what": "brass 'dun dun duuun', dramatic reveal",
+    "group": "suspense",
+    "seconds": 3.97,
+    "source": "https://www.myinstants.com/media/sounds/dun-dun-dun-sound-effect-brass_8nFBccR.mp3"
+  },
+  "nuagh_scream.wav": {
+    "what": "strained 'nuaghh' scream",
+    "group": "reaction_voice",
+    "seconds": 3.55,
+    "source": "https://www.myinstants.com/media/sounds/nuagghhhh-scream_H3TDo14.mp3"
+  },
+  "gunshot_meme.wav": {
+    "what": "loud meme gunshot",
+    "group": "impact",
+    "seconds": 1.99,
+    "source": "https://www.myinstants.com/media/sounds/gunshot-meme.mp3"
+  },
+  "fortnite_death.wav": {
+    "what": "Fortnite elimination sound",
+    "group": "game",
+    "seconds": 0.65,
+    "source": "https://www.myinstants.com/media/sounds/tmp_7901-951678082.mp3"
+  },
+  "ack.wav": {
+    "what": "choked 'ack'",
+    "group": "reaction_voice",
+    "seconds": 2.0,
+    "source": "https://www.myinstants.com/media/sounds/ack.mp3"
+  },
+  "a_few_moments_later.wav": {
+    "what": "SpongeBob narrator 'a few moments later'",
+    "group": "transition",
+    "seconds": 2.0,
+    "source": "https://www.myinstants.com/media/sounds/a-few-moments-later-sponge-bob-sfx-fun.mp3"
+  },
+  "tuco_get_out.wav": {
+    "what": "Tuco (Breaking Bad) 'get out!'",
+    "group": "reaction_voice",
+    "seconds": 0.97,
+    "source": "https://www.myinstants.com/media/sounds/tuco-get-out.mp3"
+  },
+  "discord_notification.wav": {
+    "what": "Discord message ping",
+    "group": "alert_ui",
+    "seconds": 0.26,
+    "source": "https://www.myinstants.com/media/sounds/discord-notification.mp3"
+  },
+  "oh_my_god.wav": {
+    "what": "'oh my god' meme voice",
+    "group": "reaction_voice",
+    "seconds": 1.63,
+    "source": "https://www.myinstants.com/media/sounds/oh-my-god-meme.mp3"
+  },
+  "horror_meme_music.wav": {
+    "what": "creepy horror meme music",
+    "group": "suspense",
+    "seconds": 6.0,
+    "source": "https://www.myinstants.com/media/sounds/horrormememusic.mp3"
+  },
+  "roblox_oof.wav": {
+    "what": "Roblox 'oof' death sound",
+    "group": "game",
+    "seconds": 0.36,
+    "source": "https://www.myinstants.com/media/sounds/roblox-death-sound_1.mp3"
+  },
+  "censor_beep.wav": {
+    "what": "censor bleep",
+    "group": "alert_ui",
+    "seconds": 0.25,
+    "source": "https://www.myinstants.com/media/sounds/censor-beep-1.mp3"
+  },
+  "correct_answer.wav": {
+    "what": "game-show correct-answer chime",
+    "group": "alert_ui",
+    "seconds": 0.95,
+    "source": "https://www.myinstants.com/media/sounds/correct.mp3"
+  },
+  "duck_toy_squeak.wav": {
+    "what": "rubber duck squeak",
+    "group": "cartoon",
+    "seconds": 0.45,
+    "source": "https://www.myinstants.com/media/sounds/duck-toy-sound.mp3"
+  },
+  "slap_hard.wav": {
+    "what": "hard slap",
+    "group": "impact",
+    "seconds": 0.54,
+    "source": "https://www.myinstants.com/media/sounds/slap-soundmaster13-49669815_4L20wGP.mp3"
+  },
+  "mlg_airhorn.wav": {
+    "what": "MLG air horn blasts, over-the-top hype",
+    "group": "impact",
+    "seconds": 2.94,
+    "source": "https://www.myinstants.com/media/sounds/mlg-airhorn.mp3"
+  },
+  "iphone_notification.wav": {
+    "what": "iPhone tri-tone notification",
+    "group": "alert_ui",
+    "seconds": 2.27,
+    "source": "https://www.myinstants.com/media/sounds/notification_o14egLP.mp3"
+  },
+  "baby_laughing.wav": {
+    "what": "baby laughing",
+    "group": "reaction_voice",
+    "seconds": 5.0,
+    "source": "https://www.myinstants.com/media/sounds/baby-laughing-meme.mp3"
+  },
+  "audience_aww.wav": {
+    "what": "studio audience 'awww'",
+    "group": "reaction_voice",
+    "seconds": 1.51,
+    "source": "https://www.myinstants.com/media/sounds/studio-audience-awwww-sound-fx.mp3"
+  },
+  "money_sound.wav": {
+    "what": "cash register / money sound, profit",
+    "group": "alert_ui",
+    "seconds": 3.0,
+    "source": "https://www.myinstants.com/media/sounds/money-soundfx.mp3"
+  },
+  "bonk.wav": {
+    "what": "doge 'bonk' hit",
+    "group": "impact",
+    "seconds": 0.38,
+    "source": "https://www.myinstants.com/media/sounds/bonk_7zPAD7C.mp3"
+  },
+  "huh_meme.wav": {
+    "what": "flat confused 'huh?'",
+    "group": "reaction_voice",
+    "seconds": 0.61,
+    "source": "https://www.myinstants.com/media/sounds/huh_37bAoRo.mp3"
+  },
+  "mouse_click.wav": {
+    "what": "single mouse click",
+    "group": "alert_ui",
+    "seconds": 0.18,
+    "source": "https://www.myinstants.com/media/sounds/mouse-click-sound.mp3"
+  },
+  "psycho_scream.wav": {
+    "what": "horror-film scream",
+    "group": "suspense",
+    "seconds": 4.0,
+    "source": "https://www.myinstants.com/media/sounds/psycho-scream-soundbible.mp3"
+  },
+  "pop_sfx.wav": {
+    "what": "bubble pop",
+    "group": "transition",
+    "seconds": 0.25,
+    "source": "https://www.myinstants.com/media/sounds/pop_7e9Is8L.mp3"
+  },
+  "run_vine.wav": {
+    "what": "Vine 'RUN!' shout",
+    "group": "reaction_voice",
+    "seconds": 3.0,
+    "source": "https://www.myinstants.com/media/sounds/run-vine-sound-effect.mp3"
+  },
+  "mac_quack.wav": {
+    "what": "Mac 'quack' alert",
+    "group": "alert_ui",
+    "seconds": 0.23,
+    "source": "https://www.myinstants.com/media/sounds/mac-quack.mp3"
+  },
+  "taco_bell_bong.wav": {
+    "what": "Taco Bell bong, bass boosted",
+    "group": "impact",
+    "seconds": 1.77,
+    "source": "https://www.myinstants.com/media/sounds/taco-bell-boosted.mp3"
+  },
+  "prowler.wav": {
+    "what": "Spider-Verse Prowler siren, a threat appears",
+    "group": "suspense",
+    "seconds": 3.57,
+    "source": "https://www.myinstants.com/media/sounds/prowler-sound-effect_6bXErot.mp3"
+  },
+  "gta_wasted.wav": {
+    "what": "GTA V 'Wasted' death sting",
+    "group": "game",
+    "seconds": 5.0,
+    "source": "https://www.myinstants.com/media/sounds/gta-v-death-sound-effect-102.mp3"
+  },
+  "riser_metallic.wav": {
+    "what": "metallic riser into a hit",
+    "group": "transition",
+    "seconds": 1.84,
+    "source": "https://www.myinstants.com/media/sounds/popular-riser-metallic-sound-effect.mp3"
+  },
+  "oh_no_no_no_laugh.wav": {
+    "what": "'oh no no no' wheezing laugh",
+    "group": "reaction_voice",
+    "seconds": 5.0,
+    "source": "https://www.myinstants.com/media/sounds/oh-no-no-no-no-laugh.mp3"
+  },
+  "windows_xp_error.wav": {
+    "what": "Windows XP critical stop",
+    "group": "alert_ui",
+    "seconds": 0.82,
+    "source": "https://www.myinstants.com/media/sounds/windows-xp-critical-error-full-version.mp3"
+  },
+  "mario_jump.wav": {
+    "what": "Mario jump",
+    "group": "game",
+    "seconds": 0.73,
+    "source": "https://www.myinstants.com/media/sounds/maro-jump-sound-effect_1.mp3"
+  },
+  "discord_join.wav": {
+    "what": "Discord call join sound",
+    "group": "alert_ui",
+    "seconds": 0.74,
+    "source": "https://www.myinstants.com/media/sounds/yt1s_nYWSz5R.mp3"
+  },
+  "yippee.wav": {
+    "what": "tiny 'yippee!' cheer",
+    "group": "reaction_voice",
+    "seconds": 1.84,
+    "source": "https://www.myinstants.com/media/sounds/yiipppeeee.mp3"
+  },
+  "flashbang.wav": {
+    "what": "Counter-Strike flashbang bang and ring",
+    "group": "impact",
+    "seconds": 4.14,
+    "source": "https://www.myinstants.com/media/sounds/flashbang-cs_qoRhxLn.mp3"
+  },
+  "social_credit_siren.wav": {
+    "what": "siren from the -999 social credit meme",
+    "group": "alert_ui",
+    "seconds": 5.0,
+    "source": "https://www.myinstants.com/media/sounds/999-social-credit-siren.mp3"
+  },
+  "cartoon_slip.wav": {
+    "what": "cartoon slip and fall",
+    "group": "cartoon",
+    "seconds": 0.2,
+    "source": "https://www.myinstants.com/media/sounds/cartoonslip.mp3"
+  },
+  "awkward_moment.wav": {
+    "what": "awkward-moment sting",
+    "group": "fail",
+    "seconds": 1.17,
+    "source": "https://www.myinstants.com/media/sounds/awkward-moment.mp3"
+  },
+  "minecraft_eating.wav": {
+    "what": "Minecraft eating 'nom nom'",
+    "group": "game",
+    "seconds": 1.52,
+    "source": "https://www.myinstants.com/media/sounds/nom-nom-nom_gPJiWn4.mp3"
+  },
+  "womp_womp.wav": {
+    "what": "sad trombone 'womp womp womp'",
+    "group": "fail",
+    "seconds": 3.41,
+    "source": "https://www.myinstants.com/media/sounds/downer_noise.mp3"
+  },
+  "heavenly_choir.wav": {
+    "what": "heavenly choir, something glorious appears",
+    "group": "music_sting",
+    "seconds": 6.0,
+    "source": "https://www.myinstants.com/media/sounds/heavenly-music-gaming-sound-effect-hd-mp3cut.mp3"
+  },
+  "danger_alarm.wav": {
+    "what": "danger alarm siren",
+    "group": "alert_ui",
+    "seconds": 5.0,
+    "source": "https://www.myinstants.com/media/sounds/danger-alarm-sound-effect-meme.mp3"
+  },
+  "dj_airhorn.wav": {
+    "what": "DJ air horn",
+    "group": "impact",
+    "seconds": 2.78,
+    "source": "https://www.myinstants.com/media/sounds/dj-airhorn-sound-effect-kingbeatz_1.mp3"
+  },
+  "gta_v_notification.wav": {
+    "what": "GTA V phone notification",
+    "group": "game",
+    "seconds": 0.98,
+    "source": "https://www.myinstants.com/media/sounds/gta-v-notification.mp3"
+  },
+  "goofy_car_horn.wav": {
+    "what": "silly musical car horn",
+    "group": "cartoon",
+    "seconds": 2.77,
+    "source": "https://www.myinstants.com/media/sounds/goofy-ahh-car-horn.mp3"
+  },
+  "emotional_damage.wav": {
+    "what": "Steven He 'emotional damage!'",
+    "group": "reaction_voice",
+    "seconds": 3.16,
+    "source": "https://www.myinstants.com/media/sounds/emotional-damage-meme.mp3"
+  },
+  "gah_dayum.wav": {
+    "what": "'gah dayum!'",
+    "group": "reaction_voice",
+    "seconds": 0.95,
+    "source": "https://www.myinstants.com/media/sounds/gah-dayum.mp3"
+  },
+  "goku_drip.wav": {
+    "what": "Goku drip theme, someone looking too cool",
+    "group": "music_sting",
+    "seconds": 4.81,
+    "source": "https://www.myinstants.com/media/sounds/drip-goku-meme-song-original-dragon-ball-super-music-clash-of-gods-in-description.mp3"
+  },
+  "minecraft_click.wav": {
+    "what": "Minecraft menu click",
+    "group": "game",
+    "seconds": 0.17,
+    "source": "https://www.myinstants.com/media/sounds/minecraft_click.mp3"
+  },
+  "whoosh_wind.wav": {
+    "what": "windy whoosh",
+    "group": "transition",
+    "seconds": 0.48,
+    "source": "https://www.myinstants.com/media/sounds/whoosh-wind.mp3"
+  },
+  "mario_coin.wav": {
+    "what": "Mario coin",
+    "group": "game",
+    "seconds": 0.94,
+    "source": "https://www.myinstants.com/media/sounds/mario_coin_sound.mp3"
+  },
+  "minecraft_hit.wav": {
+    "what": "Minecraft damage hit",
+    "group": "game",
+    "seconds": 0.26,
+    "source": "https://www.myinstants.com/media/sounds/minecraft_hit_soundmp3converter.mp3"
+  },
+  "fart_dry.wav": {
+    "what": "short dry fart",
+    "group": "cartoon",
+    "seconds": 0.27,
+    "source": "https://www.myinstants.com/media/sounds/dry-fart.mp3"
+  },
+  "fart_reverb.wav": {
+    "what": "fart with huge reverb",
+    "group": "cartoon",
+    "seconds": 1.42,
+    "source": "https://www.myinstants.com/media/sounds/fart-with-reverb.mp3"
+  },
+  "chinese_gong.wav": {
+    "what": "Chinese gong hit with long ring, grand entrance or 'wise master' joke",
+    "group": "impact",
+    "seconds": 6.0,
+    "source": "https://www.youtube.com/watch?v=kxKCRaAEwAY&t=0s"
+  },
+  "awkward_pause.wav": {
+    "what": "awkward pause sting, a joke that died",
+    "group": "fail",
+    "seconds": 3.06,
+    "source": "https://www.youtube.com/watch?v=kxKCRaAEwAY&t=9s"
+  },
+  "camera_flash.wav": {
+    "what": "camera flash pop, photo moment",
+    "group": "alert_ui",
+    "seconds": 0.89,
+    "source": "https://www.youtube.com/watch?v=kxKCRaAEwAY&t=15s"
+  },
+  "collect_gold.wav": {
+    "what": "gold/coin collect jingle, gaining money",
+    "group": "game",
+    "seconds": 1.24,
+    "source": "https://www.youtube.com/watch?v=kxKCRaAEwAY&t=16s"
+  },
+  "skibidi_boom.wav": {
+    "what": "'skibidi' boom hit, brain-rot punchline",
+    "group": "impact",
+    "seconds": 2.67,
+    "source": "https://www.youtube.com/watch?v=kxKCRaAEwAY&t=25s"
+  },
+  "magic_spell.wav": {
+    "what": "magic spell sparkle, something appears",
+    "group": "transition",
+    "seconds": 1.34,
+    "source": "https://www.youtube.com/watch?v=kxKCRaAEwAY&t=30s"
+  },
+  "rude_eternal_youth.wav": {
+    "what": "RUDE 'Eternal Youth' opening, dreamy nostalgia edit",
+    "group": "music_sting",
+    "seconds": 5.42,
+    "source": "https://www.youtube.com/watch?v=kxKCRaAEwAY&t=32s"
+  },
+  "man_falling_stairs.wav": {
+    "what": "man tumbling down stairs",
+    "group": "fail",
+    "seconds": 1.93,
+    "source": "https://www.youtube.com/watch?v=kxKCRaAEwAY&t=43s"
+  },
+  "cash_register.wav": {
+    "what": "cash register ka-ching, a sale or payday",
+    "group": "alert_ui",
+    "seconds": 2.28,
+    "source": "https://www.youtube.com/watch?v=kxKCRaAEwAY&t=62s"
+  },
+  "cinematic_boom.wav": {
+    "what": "cinematic trailer boom with tail, serious reveal",
+    "group": "impact",
+    "seconds": 4.19,
+    "source": "https://www.youtube.com/watch?v=kxKCRaAEwAY&t=74s"
+  },
+  "thank_you_voice.wav": {
+    "what": "voice saying 'thank you!'",
+    "group": "reaction_voice",
+    "seconds": 0.95,
+    "source": "https://www.youtube.com/watch?v=kxKCRaAEwAY&t=79s"
+  },
+  "discord_leave.wav": {
+    "what": "Discord call leave sound, someone quits",
+    "group": "alert_ui",
+    "seconds": 0.68,
+    "source": "https://www.youtube.com/watch?v=kxKCRaAEwAY&t=82s"
+  },
+  "discord_ringtone.wav": {
+    "what": "Discord incoming call ringtone",
+    "group": "alert_ui",
+    "seconds": 5.25,
+    "source": "https://www.youtube.com/watch?v=kxKCRaAEwAY&t=84s"
+  },
+  "iphone_send.wav": {
+    "what": "iPhone message sent swoosh",
+    "group": "alert_ui",
+    "seconds": 0.39,
+    "source": "https://www.youtube.com/watch?v=kxKCRaAEwAY&t=92s"
+  },
+  "iphone_receive.wav": {
+    "what": "iPhone message received",
+    "group": "alert_ui",
+    "seconds": 0.55,
+    "source": "https://www.youtube.com/watch?v=kxKCRaAEwAY&t=93s"
+  },
+  "build_up.wav": {
+    "what": "short build-up riser",
+    "group": "transition",
+    "seconds": 2.3,
+    "source": "https://www.youtube.com/watch?v=kxKCRaAEwAY&t=95s"
+  },
+  "hells_kitchen_suspense.wav": {
+    "what": "Hell's Kitchen tension sting, judgement coming",
+    "group": "suspense",
+    "seconds": 2.6,
+    "source": "https://www.youtube.com/watch?v=kxKCRaAEwAY&t=106s"
+  },
+  "munch_bite.wav": {
+    "what": "crunchy bite",
+    "group": "cartoon",
+    "seconds": 0.4,
+    "source": "https://www.youtube.com/watch?v=kxKCRaAEwAY&t=116s"
+  },
+  "french_meme.wav": {
+    "what": "French accordion meme tune",
+    "group": "music_sting",
+    "seconds": 3.66,
+    "source": "https://www.youtube.com/watch?v=kxKCRaAEwAY&t=117s"
+  },
+  "god_damn_voice.wav": {
+    "what": "voice 'god damn!' (mild swear), impressed",
+    "group": "reaction_voice",
+    "seconds": 1.11,
+    "source": "https://www.youtube.com/watch?v=kxKCRaAEwAY&t=121s"
+  },
+  "travis_scott_meme.wav": {
+    "what": "Travis Scott ad-lib meme",
+    "group": "reaction_voice",
+    "seconds": 3.18,
+    "source": "https://www.youtube.com/watch?v=kxKCRaAEwAY&t=123s"
+  },
+  "anime_punch.wav": {
+    "what": "anime punch impact",
+    "group": "impact",
+    "seconds": 1.38,
+    "source": "https://www.youtube.com/watch?v=kxKCRaAEwAY&t=131s"
+  },
+  "lego_breaking.wav": {
+    "what": "Lego bricks breaking apart, something falls to pieces",
+    "group": "impact",
+    "seconds": 1.12,
+    "source": "https://www.youtube.com/watch?v=kxKCRaAEwAY&t=133s"
+  },
+  "twitch_alert.wav": {
+    "what": "Twitch follower/sub alert",
+    "group": "alert_ui",
+    "seconds": 1.67,
+    "source": "https://www.youtube.com/watch?v=kxKCRaAEwAY&t=147s"
+  },
+  "tf2_om_nom_nom.wav": {
+    "what": "TF2 Heavy 'om nom nom' eating",
+    "group": "game",
+    "seconds": 2.42,
+    "source": "https://www.youtube.com/watch?v=kxKCRaAEwAY&t=150s"
+  },
+  "police_radio_beep.wav": {
+    "what": "police radio beep",
+    "group": "alert_ui",
+    "seconds": 0.32,
+    "source": "https://www.youtube.com/watch?v=kxKCRaAEwAY&t=156s"
+  },
+  "glass_breaking.wav": {
+    "what": "glass shattering",
+    "group": "impact",
+    "seconds": 0.66,
+    "source": "https://www.youtube.com/watch?v=kxKCRaAEwAY&t=157s"
+  },
+  "goat_scream.wav": {
+    "what": "screaming goat",
+    "group": "cartoon",
+    "seconds": 1.94,
+    "source": "https://www.youtube.com/watch?v=a9P_j1gMXBo&t=13s"
+  },
+  "no_god_please_no.wav": {
+    "what": "Michael Scott 'no, God, please no!'",
+    "group": "reaction_voice",
+    "seconds": 5.92,
+    "source": "https://www.youtube.com/watch?v=a9P_j1gMXBo&t=102s"
+  },
+  "dramatic_sound.wav": {
+    "what": "dramatic sting",
+    "group": "suspense",
+    "seconds": 3.14,
+    "source": "https://www.youtube.com/watch?v=a9P_j1gMXBo&t=138s"
+  },
+  "just_do_it.wav": {
+    "what": "Shia LaBeouf 'do it!' shout",
+    "group": "reaction_voice",
+    "seconds": 0.77,
+    "source": "https://www.youtube.com/watch?v=a9P_j1gMXBo&t=141s"
+  },
+  "thats_pretty_good.wav": {
+    "what": "iDubbbz 'hey, that's pretty good'",
+    "group": "reaction_voice",
+    "seconds": 2.98,
+    "source": "https://www.youtube.com/watch?v=a9P_j1gMXBo&t=146s"
+  },
+  "two_hours_later.wav": {
+    "what": "SpongeBob narrator '2 hours later'",
+    "group": "transition",
+    "seconds": 1.79,
+    "source": "https://www.youtube.com/watch?v=a9P_j1gMXBo&t=151s"
+  },
+  "dolphin_chatter.wav": {
+    "what": "dolphin chatter (the censor-a-swear sound)",
+    "group": "cartoon",
+    "seconds": 2.78,
+    "source": "https://www.youtube.com/watch?v=a9P_j1gMXBo&t=172s"
+  },
+  "drum_roll.wav": {
+    "what": "drum roll before a reveal",
+    "group": "suspense",
+    "seconds": 4.49,
+    "source": "https://www.youtube.com/watch?v=a9P_j1gMXBo&t=175s"
+  },
+  "mario_kart_start.wav": {
+    "what": "Mario Kart race start countdown",
+    "group": "game",
+    "seconds": 4.04,
+    "source": "https://www.youtube.com/watch?v=a9P_j1gMXBo&t=180s"
+  },
+  "easy_voice.wav": {
+    "what": "'easy' voice sting",
+    "group": "reaction_voice",
+    "seconds": 0.82,
+    "source": "https://www.youtube.com/watch?v=a9P_j1gMXBo&t=187s"
+  },
+  "explosion_meme.wav": {
+    "what": "classic low-quality meme explosion",
+    "group": "impact",
+    "seconds": 2.98,
+    "source": "https://www.youtube.com/watch?v=a9P_j1gMXBo&t=202s"
+  },
+  "hey_what_happened.wav": {
+    "what": "'hey, what happened?'",
+    "group": "reaction_voice",
+    "seconds": 1.5,
+    "source": "https://www.youtube.com/watch?v=a9P_j1gMXBo&t=205s"
+  },
+  "crowd_laughing.wav": {
+    "what": "sitcom audience laughing",
+    "group": "reaction_voice",
+    "seconds": 5.93,
+    "source": "https://www.youtube.com/watch?v=a9P_j1gMXBo&t=208s"
+  },
+  "cartoon_running.wav": {
+    "what": "cartoon feet-spinning run",
+    "group": "cartoon",
+    "seconds": 3.3,
+    "source": "https://www.youtube.com/watch?v=a9P_j1gMXBo&t=233s"
+  },
+  "falcon_punch.wav": {
+    "what": "Captain Falcon 'Falcon... punch!'",
+    "group": "game",
+    "seconds": 2.18,
+    "source": "https://www.youtube.com/watch?v=a9P_j1gMXBo&t=237s"
+  },
+  "crickets.wav": {
+    "what": "crickets, dead silence after a line",
+    "group": "fail",
+    "seconds": 5.0,
+    "source": "https://www.youtube.com/watch?v=a9P_j1gMXBo&t=243s"
+  },
+  "shots_fired.wav": {
+    "what": "'shots fired' call-out",
+    "group": "reaction_voice",
+    "seconds": 2.32,
+    "source": "https://www.youtube.com/watch?v=a9P_j1gMXBo&t=259s"
+  },
+  "suspense_build.wav": {
+    "what": "slow suspense build",
+    "group": "suspense",
+    "seconds": 5.92,
+    "source": "https://www.youtube.com/watch?v=BpSygUv0qEE&t=0s"
+  },
+  "epic_choir_suspense.wav": {
+    "what": "epic choir sting",
+    "group": "suspense",
+    "seconds": 2.65,
+    "source": "https://www.youtube.com/watch?v=BpSygUv0qEE&t=12s"
+  },
+  "boom_swoosh.wav": {
+    "what": "boom into swoosh",
+    "group": "transition",
+    "seconds": 2.67,
+    "source": "https://www.youtube.com/watch?v=BpSygUv0qEE&t=25s"
+  },
+  "inception_horn.wav": {
+    "what": "Inception 'BRAAAM' fog horn, huge dramatic moment",
+    "group": "impact",
+    "seconds": 5.72,
+    "source": "https://www.youtube.com/watch?v=BpSygUv0qEE&t=29s"
+  },
+  "punch_whack.wav": {
+    "what": "single punch whack",
+    "group": "impact",
+    "seconds": 0.58,
+    "source": "https://www.youtube.com/watch?v=BpSygUv0qEE&t=37s"
+  },
+  "denied.wav": {
+    "what": "'denied!' voice",
+    "group": "reaction_voice",
+    "seconds": 1.67,
+    "source": "https://www.youtube.com/watch?v=BpSygUv0qEE&t=51s"
+  },
+  "you_suck.wav": {
+    "what": "'you suck!' voice",
+    "group": "reaction_voice",
+    "seconds": 1.23,
+    "source": "https://www.youtube.com/watch?v=BpSygUv0qEE&t=57s"
+  },
+  "evil_laugh.wav": {
+    "what": "villain evil laugh",
+    "group": "reaction_voice",
+    "seconds": 5.93,
+    "source": "https://www.youtube.com/watch?v=BpSygUv0qEE&t=74s"
+  },
+  "say_what.wav": {
+    "what": "'say what?!'",
+    "group": "reaction_voice",
+    "seconds": 1.69,
+    "source": "https://www.youtube.com/watch?v=BpSygUv0qEE&t=92s"
+  },
+  "monster_kill.wav": {
+    "what": "Unreal Tournament 'M-M-M-Monster kill!'",
+    "group": "game",
+    "seconds": 4.51,
+    "source": "https://www.youtube.com/watch?v=BpSygUv0qEE&t=96s"
+  },
+  "falling_whistle.wav": {
+    "what": "long falling whistle",
+    "group": "cartoon",
+    "seconds": 5.1,
+    "source": "https://www.youtube.com/watch?v=BpSygUv0qEE&t=132s"
+  },
+  "lightsaber.wav": {
+    "what": "lightsaber swing",
+    "group": "impact",
+    "seconds": 0.71,
+    "source": "https://www.youtube.com/watch?v=BpSygUv0qEE&t=197s"
+  },
+  "slow_mo_down.wav": {
+    "what": "slow-motion power-down",
+    "group": "transition",
+    "seconds": 2.52,
+    "source": "https://www.youtube.com/watch?v=BpSygUv0qEE&t=205s"
+  },
+  "illuminati_theme.wav": {
+    "what": "X-Files/Illuminati theme, conspiracy moment",
+    "group": "suspense",
+    "seconds": 5.94,
+    "source": "https://www.youtube.com/watch?v=BpSygUv0qEE&t=221s"
+  },
+  "fus_ro_dah.wav": {
+    "what": "Skyrim 'Fus Ro Dah!' shout",
+    "group": "game",
+    "seconds": 2.33,
+    "source": "https://www.youtube.com/watch?v=BpSygUv0qEE&t=230s"
+  },
+  "heavy_breath.wav": {
+    "what": "heavy breathing, fear or exhaustion",
+    "group": "suspense",
+    "seconds": 4.4,
+    "source": "https://www.youtube.com/watch?v=BpSygUv0qEE&t=258s"
+  },
+  "jazzy_comedy.wav": {
+    "what": "jazzy comedy music bed",
+    "group": "music_sting",
+    "seconds": 5.93,
+    "source": "https://www.youtube.com/watch?v=BpSygUv0qEE&t=271s"
+  },
+  "baby_crying.wav": {
+    "what": "baby crying",
+    "group": "fail",
+    "seconds": 3.3,
+    "source": "https://www.youtube.com/watch?v=BpSygUv0qEE&t=331s"
+  },
+  "dinosaur_roar.wav": {
+    "what": "dinosaur roar",
+    "group": "impact",
+    "seconds": 2.91,
+    "source": "https://www.youtube.com/watch?v=BpSygUv0qEE&t=394s"
+  },
+  "awkward_cricket.wav": {
+    "what": "awkward cricket chirps, dead silence after a joke",
+    "group": "viral",
+    "seconds": 3.99,
+    "source": "https://www.myinstants.com/media/sounds/awkward-cricket-sound-effect.mp3"
+  },
+  "gah_dayum_flashbang_long.wav": {
+    "what": "\"gah dayum\" plus flashbang ring, stunned by a look",
+    "group": "viral",
+    "seconds": 21.53,
+    "source": "https://www.myinstants.com/media/sounds/gah-dayum-flashbang-long.mp3"
+  },
+  "chicken_screaming_on_a_tree.wav": {
+    "what": "chicken scream, chaos",
+    "group": "viral",
+    "seconds": 4.52,
+    "source": "https://www.myinstants.com/media/sounds/chicken-screaming-on-a-tree.mp3"
+  },
+  "oi_oi_oe_oi_a_eye_eye.wav": {
+    "what": "spinning cat \"oiia\" chant, silly happy moment",
+    "group": "viral",
+    "seconds": 5.05,
+    "source": "https://www.myinstants.com/media/sounds/oi-oi-oe-oi-a-eye-eye.mp3"
+  },
+  "jay_you_gotta_move.wav": {
+    "what": "\"Jay, you gotta move\" shout, get out of there",
+    "group": "viral",
+    "seconds": 2.28,
+    "source": "https://www.myinstants.com/media/sounds/jay-you-gotta-move_yhj6mX1.mp3"
+  },
+  "hello_hello_hello_joe_bartolozzi.wav": {
+    "what": "\"Hello? Hello??\" echo, someone not listening",
+    "group": "viral",
+    "seconds": 3.74,
+    "source": "https://www.myinstants.com/media/sounds/hello-hello-hello-joe-bartolozzi.mp3"
+  },
+  "perfect_dap_up.wav": {
+    "what": "perfect dap-up clap, two people in sync",
+    "group": "viral",
+    "seconds": 2.56,
+    "source": "https://www.myinstants.com/media/sounds/perfect-dap-up.mp3"
+  },
+  "what_minion.wav": {
+    "what": "minion \"what?\", confusion",
+    "group": "viral",
+    "seconds": 1.49,
+    "source": "https://www.myinstants.com/media/sounds/what-despicable-me-text-ringtone.mp3"
+  },
+  "nextel_sound.wav": {
+    "what": "Nextel chirp, a quick ping",
+    "group": "viral",
+    "seconds": 1.59,
+    "source": "https://www.myinstants.com/media/sounds/alerta-beep-nextel-e139.mp3"
+  },
+  "woah_woah_woah_anime_sound.wav": {
+    "what": "anime \"woah woah woah\", something impressive",
+    "group": "viral",
+    "seconds": 4.0,
+    "source": "https://www.myinstants.com/media/sounds/woah-woah-woah-anime-sound.mp3"
+  },
+  "mr_krabs_money_money.wav": {
+    "what": "Mr. Krabs money sound, a deal or paycheck",
+    "group": "viral",
+    "seconds": 2.06,
+    "source": "https://www.myinstants.com/media/sounds/mr-krabs-money-money.mp3"
+  },
+  "air_raid_siren.wav": {
+    "what": "air raid siren, incoming chaos",
+    "group": "viral",
+    "seconds": 11.1,
+    "source": "https://www.myinstants.com/media/sounds/air-raid_1.mp3"
+  },
+  "he_s_back.wav": {
+    "what": "\"he's back\" sting, a return",
+    "group": "viral",
+    "seconds": 33.37,
+    "source": "https://www.myinstants.com/media/sounds/hes-back_VSlI6p2.mp3"
+  },
+  "this_is_the_end_music.wav": {
+    "what": "\"this is the end\" sting, it is over",
+    "group": "viral",
+    "seconds": 7.99,
+    "source": "https://www.myinstants.com/media/sounds/this-is-the-end-music.mp3"
+  },
+  "bass_boost.wav": {
+    "what": "bass-boosted hit, a hard punchline",
+    "group": "viral",
+    "seconds": 3.3,
+    "source": "https://www.myinstants.com/media/sounds/bass-boost.mp3"
+  },
+  "runing.wav": {
+    "what": "running footsteps meme, someone fleeing",
+    "group": "viral",
+    "seconds": 2.44,
+    "source": "https://www.myinstants.com/media/sounds/runing.mp3"
+  },
+  "aura_farming.wav": {
+    "what": "aura farming beat, someone looking cool",
+    "group": "viral",
+    "seconds": 12.29,
+    "source": "https://www.myinstants.com/media/sounds/aura-farming.mp3"
+  },
+  "vine_boom_hq_longer.wav": {
+    "what": "long vine boom, a dramatic reveal",
+    "group": "viral",
+    "seconds": 2.95,
+    "source": "https://www.myinstants.com/media/sounds/vine-boom-hq-longer.mp3"
+  },
+  "yodel_goofy.wav": {
+    "what": "Goofy yodel holler, a fall or wipeout",
+    "group": "viral",
+    "seconds": 1.99,
+    "source": "https://www.myinstants.com/media/sounds/eene-yodel-goofy.mp3"
+  },
+  "you_know_what_that_means.wav": {
+    "what": "\"You know what that means\" meme sound",
+    "group": "viral",
+    "seconds": 1.48,
+    "source": "https://www.myinstants.com/media/sounds/you-know-what-that-means.mp3"
+  },
+  "jeopardy_daily_double.wav": {
+    "what": "\"Jeopardy Daily Double\" meme sound",
+    "group": "viral",
+    "seconds": 12.5,
+    "source": "https://www.myinstants.com/media/sounds/jeopardy-daily-double-sound-effect-from-youtube_76mCCAq.mp3"
+  },
+  "kids_saying_yay.wav": {
+    "what": "\"Kids saying yay\" meme sound",
+    "group": "viral",
+    "seconds": 4.15,
+    "source": "https://www.myinstants.com/media/sounds/kids-saying-yay-sound-effect_xryiS4g.mp3"
+  },
+  "i_am_batman.wav": {
+    "what": "\"I am Batman\" meme sound",
+    "group": "viral",
+    "seconds": 1.39,
+    "source": "https://www.myinstants.com/media/sounds/im-batman_2.mp3"
+  },
+  "push_the_button.wav": {
+    "what": "\"PUSH THE BUTTON!\" meme sound",
+    "group": "viral",
+    "seconds": 4.21,
+    "source": "https://www.myinstants.com/media/sounds/untitled_307.mp3"
+  },
+  "loser_horn.wav": {
+    "what": "\"Loser Horn\" meme sound",
+    "group": "viral",
+    "seconds": 4.87,
+    "source": "https://www.myinstants.com/media/sounds/the-price-is-right-losing-horn_2.mp3"
+  },
+  "suh_dude.wav": {
+    "what": "\"Suh Dude\" meme sound",
+    "group": "viral",
+    "seconds": 6.38,
+    "source": "https://www.myinstants.com/media/sounds/suh-dude.mp3"
+  },
+  "helicopter_meme.wav": {
+    "what": "\"helicopter meme\" meme sound",
+    "group": "viral",
+    "seconds": 7.72,
+    "source": "https://www.myinstants.com/media/sounds/helicopter-meme.mp3"
+  },
+  "who_me.wav": {
+    "what": "\"WHO ME!?\" meme sound",
+    "group": "viral",
+    "seconds": 0.94,
+    "source": "https://www.myinstants.com/media/sounds/who-me_60WMs3P.mp3"
+  },
+  "holy_jesus.wav": {
+    "what": "\"Holy Jesus\" meme sound",
+    "group": "viral",
+    "seconds": 5.99,
+    "source": "https://www.myinstants.com/media/sounds/holy-jesus-what-is-that.mp3"
+  },
+  "woosh_for_math_class.wav": {
+    "what": "\"Woosh (For Math Class)\" meme sound",
+    "group": "viral",
+    "seconds": 1.11,
+    "source": "https://www.myinstants.com/media/sounds/whoosh-sound-effect.mp3"
+  },
+  "sinatra_sheesh.wav": {
+    "what": "\"Sinatra sheesh\" meme sound",
+    "group": "viral",
+    "seconds": 1.72,
+    "source": "https://www.myinstants.com/media/sounds/sinatra-sheesh.mp3"
+  },
+  "hush_hush_hush.wav": {
+    "what": "\"Hush hush hush\" meme sound",
+    "group": "viral",
+    "seconds": 1.34,
+    "source": "https://www.myinstants.com/media/sounds/hush-hush-hush.mp3"
+  },
+  "should_i_open_it.wav": {
+    "what": "\"should i open it\" meme sound",
+    "group": "viral",
+    "seconds": 3.23,
+    "source": "https://www.myinstants.com/media/sounds/should-i-open-it.mp3"
+  },
+  "benson_you_re_fired.wav": {
+    "what": "\"Benson - You're fired!\" meme sound",
+    "group": "viral",
+    "seconds": 1.2,
+    "source": "https://www.myinstants.com/media/sounds/youre-fired.mp3"
+  },
+  "bing_chilling_john_cena.wav": {
+    "what": "\"bing chilling - john cena\" meme sound",
+    "group": "viral",
+    "seconds": 6.19,
+    "source": "https://www.myinstants.com/media/sounds/bing-chilling-john-cena.mp3"
+  },
+  "got_em.wav": {
+    "what": "\"Got em\" meme sound",
+    "group": "viral",
+    "seconds": 7.51,
+    "source": "https://www.myinstants.com/media/sounds/ha-got-em.mp3"
+  },
+  "it_s_over_strong_bad.wav": {
+    "what": "\"it's over! (strong bad)\" meme sound",
+    "group": "viral",
+    "seconds": 1.18,
+    "source": "https://www.myinstants.com/media/sounds/its_over.mp3"
+  },
+  "uh_oh_now_we_re_in_trouble_the_backyardg.wav": {
+    "what": "\"Uh Oh, Now We're in Trouble (The Backyardgians)\" meme sound",
+    "group": "viral",
+    "seconds": 6.12,
+    "source": "https://www.myinstants.com/media/sounds/uh-oh-now-were-in-trouble-the-backyardgians.mp3"
+  },
+  "let_s_get_ready_to_rumble.wav": {
+    "what": "\"Let's Get Ready to Rumble!!!\" meme sound",
+    "group": "viral",
+    "seconds": 14.01,
+    "source": "https://www.myinstants.com/media/sounds/lets-get-ready-to-rumble.mp3"
+  },
+  "honey_rizz.wav": {
+    "what": "\"Honey RIZZ\" meme sound",
+    "group": "viral",
+    "seconds": 37.15,
+    "source": "https://www.myinstants.com/media/sounds/honey-rizz_ZXQLBKM.mp3"
+  },
+  "awwwww.wav": {
+    "what": "\"Awwwww\" meme sound",
+    "group": "viral",
+    "seconds": 1.65,
+    "source": "https://www.myinstants.com/media/sounds/aww-sound-effect_to4zHzL.mp3"
+  },
+  "cha_ching.wav": {
+    "what": "\"Cha Ching\" meme sound",
+    "group": "viral",
+    "seconds": 0.59,
+    "source": "https://www.myinstants.com/media/sounds/chachingpreview.mp3"
+  },
+  "fail_meme.wav": {
+    "what": "\"Fail Meme\" meme sound",
+    "group": "viral",
+    "seconds": 6.3,
+    "source": "https://www.myinstants.com/media/sounds/directed-by-robert-b_voi2z4t_fAQDyNG.mp3"
+  },
+  "stop_hammer_time.wav": {
+    "what": "\"Stop. Hammer Time\" meme sound",
+    "group": "viral",
+    "seconds": 1.61,
+    "source": "https://www.myinstants.com/media/sounds/stop_1.mp3"
+  },
+  "mr_bill_ohhhhh_noooooo.wav": {
+    "what": "\"Mr.Bill - OHHHHH NOOOOOO!!!!\" meme sound",
+    "group": "viral",
+    "seconds": 3.43,
+    "source": "https://www.myinstants.com/media/sounds/mr-bill-ohhhhh-noooooo.mp3"
+  },
+  "vine_booooooom.wav": {
+    "what": "\"VINE BOOOOOOOM\" meme sound",
+    "group": "viral",
+    "seconds": 16.98,
+    "source": "https://www.myinstants.com/media/sounds/vine-booooooom_xGWQzyK.mp3"
+  },
+  "ko.wav": {
+    "what": "\"KO\" meme sound",
+    "group": "viral",
+    "seconds": 3.49,
+    "source": "https://www.myinstants.com/media/sounds/scott_pilgrim_-_k.mp3"
+  },
+  "is_it_a_winner.wav": {
+    "what": "\"Is it a winner?\" meme sound",
+    "group": "viral",
+    "seconds": 4.03,
+    "source": "https://www.myinstants.com/media/sounds/sad-sound.mp3"
+  },
+  "bell_ring.wav": {
+    "what": "\"bell ring\" meme sound",
+    "group": "viral",
+    "seconds": 1.61,
+    "source": "https://www.myinstants.com/media/sounds/bell-ring.mp3"
+  },
+  "drake_omg.wav": {
+    "what": "\"Drake OMG\" meme sound",
+    "group": "viral",
+    "seconds": 3.72,
+    "source": "https://www.myinstants.com/media/sounds/drake-omg.mp3"
+  },
+  "randy_orton_rko.wav": {
+    "what": "\"Randy Orton RKO\" meme sound",
+    "group": "viral",
+    "seconds": 6.48,
+    "source": "https://www.myinstants.com/media/sounds/randy-orton-rko-sound-effect_FGcWKyY.mp3"
+  },
+  "tom_holland.wav": {
+    "what": "\"tom holland\" meme sound",
+    "group": "viral",
+    "seconds": 7.41,
+    "source": "https://www.myinstants.com/media/sounds/tom-holland.mp3"
+  },
+  "what_the_hell_omg_no_wayyyyy.wav": {
+    "what": "\"WHAT THE HELL OMG NO WAYYYYY\" meme sound",
+    "group": "viral",
+    "seconds": 7.15,
+    "source": "https://www.myinstants.com/media/sounds/what-the-hell-omg-no-wayyyyy.mp3"
+  },
+  "ok_lets_goo.wav": {
+    "what": "\"Ok Lets goo\" meme sound",
+    "group": "viral",
+    "seconds": 3.21,
+    "source": "https://www.myinstants.com/media/sounds/ok-lets-goo.mp3"
+  },
+  "short_augh.wav": {
+    "what": "\"Short AUGH\" meme sound",
+    "group": "viral",
+    "seconds": 1.25,
+    "source": "https://www.myinstants.com/media/sounds/short-augh.mp3"
+  },
+  "good_evening.wav": {
+    "what": "\"Good Evening\" meme sound",
+    "group": "viral",
+    "seconds": 1.12,
+    "source": "https://www.myinstants.com/media/sounds/good-evening.mp3"
+  },
+  "steven_he_failure.wav": {
+    "what": "\"Steven he failure\" meme sound",
+    "group": "viral",
+    "seconds": 5.68,
+    "source": "https://www.myinstants.com/media/sounds/steven-he-failure.mp3"
+  },
+  "javex_fahh_2.wav": {
+    "what": "\"JAVEX FAHH 2\" meme sound",
+    "group": "viral",
+    "seconds": 1.74,
+    "source": "https://www.myinstants.com/media/sounds/javex-fahh-2.mp3"
+  },
+  "boosted_faaah_meme.wav": {
+    "what": "\"boosted faaah meme\" meme sound",
+    "group": "viral",
+    "seconds": 8.8,
+    "source": "https://www.myinstants.com/media/sounds/boosted-faaah-meme.mp3"
+  },
+  "uia_uia_uia_cat.wav": {
+    "what": "\"uia uia uia cat\" meme sound",
+    "group": "viral",
+    "seconds": 8.33,
+    "source": "https://www.myinstants.com/media/sounds/uia-uia-uia-cat.mp3"
+  },
+  "aplausos.wav": {
+    "what": "\"aplausos\" meme sound",
+    "group": "viral",
+    "seconds": 17.69,
+    "source": "https://www.myinstants.com/media/sounds/app-12.mp3"
+  },
+  "welcome_to_the_gulag.wav": {
+    "what": "\"Welcome to the gulag.\" meme sound",
+    "group": "viral",
+    "seconds": 4.12,
+    "source": "https://www.myinstants.com/media/sounds/gulag3.mp3"
+  },
+  "umm_chile_anyway_so.wav": {
+    "what": "\"Umm Chile anyway so\" meme sound",
+    "group": "viral",
+    "seconds": 4.72,
+    "source": "https://www.myinstants.com/media/sounds/y2mate_41Mn13A.mp3"
+  },
+  "your_not_that_guy.wav": {
+    "what": "\"your not that guy\" meme sound",
+    "group": "viral",
+    "seconds": 10.25,
+    "source": "https://www.myinstants.com/media/sounds/youre-not-that-guy-pal-trust-me_f3HpkNE.mp3"
+  },
+  "fah_original.wav": {
+    "what": "\"Original fah\" — the trending fah shout (different from faaah.wav)",
+    "group": "viral",
+    "seconds": 1.83,
+    "source": "https://www.myinstants.com/media/sounds/original-fah.mp3"
+  },
+  "fahhh_long.wav": {
+    "what": "\"FAHHHHHHHHH!!!\" — the trending fah shout (different from faaah.wav)",
+    "group": "viral",
+    "seconds": 2.52,
+    "source": "https://www.myinstants.com/media/sounds/fahhhhhhhhh_KSB1Rm5.mp3"
+  },
+  "fahhh.wav": {
+    "what": "\"Fahhh\" — the trending fah shout (different from faaah.wav)",
+    "group": "viral",
+    "seconds": 2.12,
+    "source": "https://www.myinstants.com/media/sounds/fahhh_KcgAXfs.mp3"
+  },
+  "fahh_and_vine_boom.wav": {
+    "what": "\"fahh and vine boom\" — the trending fah shout (different from faaah.wav)",
+    "group": "viral",
+    "seconds": 2.29,
+    "source": "https://www.myinstants.com/media/sounds/fahh-and-vine-boom.mp3"
+  },
+  "fah_perfect_sync.wav": {
+    "what": "\"FAH PERFECT SYNC\" — the trending fah shout (different from faaah.wav)",
+    "group": "viral",
+    "seconds": 2.01,
+    "source": "https://www.myinstants.com/media/sounds/fah-perfect-sync.mp3"
+  },
+  "monkeys_spinning_monkeys.wav": {
+    "what": "bouncy, silly; the most-used comedy track online (pranks, goofing around)",
+    "group": "music",
+    "seconds": 125.1,
+    "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Monkeys%20Spinning%20Monkeys.mp3",
+    "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+    "credit": "\"Monkeys Spinning Monkeys\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/"
+  },
+  "fluffing_a_duck.wav": {
+    "what": "playful, mischievous; the Golden Globes 2024 bit (awkward or cheeky moments)",
+    "group": "music",
+    "seconds": 67.4,
+    "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fluffing%20a%20Duck.mp3",
+    "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+    "credit": "\"Fluffing a Duck\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/"
+  },
+  "sneaky_snitch.wav": {
+    "what": "tiptoeing pizzicato (sneaking up, a prank being set up)",
+    "group": "music",
+    "seconds": 136.6,
+    "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sneaky%20Snitch.mp3",
+    "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+    "credit": "\"Sneaky Snitch\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/"
+  },
+  "investigations.wav": {
+    "what": "quirky, curious (someone working something out, confusion)",
+    "group": "music",
+    "seconds": 93.5,
+    "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Investigations.mp3",
+    "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+    "credit": "\"Investigations\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/"
+  },
+  "pixel_peeker_polka_faster.wav": {
+    "what": "fast chaotic polka (chaos, things going wrong)",
+    "group": "music",
+    "seconds": 202.0,
+    "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Pixel%20Peeker%20Polka%20-%20faster.mp3",
+    "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+    "credit": "\"Pixel Peeker Polka - faster\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/"
+  },
+  "life_of_riley.wav": {
+    "what": "carefree, cheerful (wholesome, happy duo moments)",
+    "group": "music",
+    "seconds": 235.4,
+    "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Life%20of%20Riley.mp3",
+    "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+    "credit": "\"Life of Riley\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/"
+  },
+  "carefree.wav": {
+    "what": "BANNED by the owner (13 Dec 2026): never use this track or anything that sounds like it (light, sunny ukulele/whistle)",
+    "group": "music",
+    "seconds": 205.1,
+    "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3",
+    "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+    "credit": "\"Carefree\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/"
+  },
+  "wallpaper.wav": {
+    "what": "calm, cheerful, unobtrusive (talking moments)",
+    "group": "music",
+    "seconds": 220.1,
+    "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Wallpaper.mp3",
+    "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+    "credit": "\"Wallpaper\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/"
+  },
+  "scheming_weasel_faster.wav": {
+    "what": "sneaky, cartoonish (mischief, a trick)",
+    "group": "music",
+    "seconds": 89.1,
+    "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Scheming%20Weasel%20faster.mp3",
+    "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+    "credit": "\"Scheming Weasel faster\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/"
+  },
+  "merry_go.wav": {
+    "what": "carnival, silly (playful banter)",
+    "group": "music",
+    "seconds": 120.4,
+    "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Merry%20Go.mp3",
+    "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+    "credit": "\"Merry Go\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/"
+  },
+  "dreamer.wav": {
+    "what": "soft, dreamy piano (graceful, magical or beautiful looks)",
+    "group": "music",
+    "seconds": 187.6,
+    "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dreamer.mp3",
+    "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+    "credit": "\"Dreamer\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/"
+  }
+}

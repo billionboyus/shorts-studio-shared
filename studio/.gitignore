@@ -1,0 +1,13 @@
+# Private credentials and runtime data
+.env*
+!.env.example
+*.pem
+*.key
+node_modules/
+.next/
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+
+# The local SQLite database
+data/

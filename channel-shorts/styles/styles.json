@@ -1,0 +1,82 @@
+{
+  "styles": [
+    {
+      "id": "popbuzzmemes",
+      "name": "POPbuzz Memes style",
+      "kind": "Meme Short",
+      "from": "@popbuzzmemes",
+      "summary": "Marvel movie moments and behind-the-scenes clips, 6–8 s (up to 16 s for a two-punchline exchange): a centred Poppins SemiBold headline (51 px, 77 px lines, up to 4 lines, the subject's name in yellow; first line's top at y 403 for three lines), the last line's box (descenders and emoji) ending at y 609, a 40 px gap, then the clip full width as a 4:3 window (1080x810) at y 650–1459, black below; a letterboxed source is cropped inside its bars (crop [h*4/3, h, x, y]). No logo or brand block unless a render asks for it. Owner-approved framing (10 Dec 2026); the renderer's \"style\": \"popbuzzmemes\" preset applies it.",
+      "spec": "analysis/popbuzzmemes/popbuzzmemes-marvel-meme-style.md",
+      "renderedWith": "channel-shorts/tools/render_cinevault.py with \"style\": \"popbuzzmemes\"",
+      "outputs": [
+        "channel-shorts/reviews"
+      ],
+      "analysis": "analysis/popbuzzmemes"
+    },
+    {
+      "id": "cinevault",
+      "name": "Cine Vault style",
+      "kind": "Celebrity Short",
+      "from": "@cinevault.mp4",
+      "summary": "Celebrities on press tours (premieres, junkets, interviews): a 6–8 s moment (up to 16 s only for a two-punchline exchange), white three-line headline (46 px) above the clip, reaction line on the clip; the clip's own sound over a dark, muffled, drumless pad (theirs is Max Specter's \"Just Asking at Night\", ours an original built from its measurements), or the bed alone for a silent look; a vine boom on the main beat (two on a two-beat exchange) and the \"FAHH\" across the loop, mastered at -12 LUFS. No brand block or watermark unless a render asks for it (\"branding\": true).",
+      "spec": "analysis/cinevault/cinevault-press-tour-style.md",
+      "renderedWith": "channel-shorts/tools/render_cinevault.py",
+      "outputs": [
+        "channel-shorts/reviews"
+      ],
+      "analysis": "analysis/cinevault"
+    },
+    {
+      "id": "cinevault-highlights",
+      "name": "Cine Vault Highlights style",
+      "kind": "Celebrity Short",
+      "from": "House style (Cine Vault layout + ASD Mix colour coding)",
+      "summary": "Celebrity moments, 6–8 s best moment (longer only for a two-beat exchange that needs it, to about 16 s): left-aligned white Poppins three-line headline with 2–4 key phrases in ASD yellow (#ffcd00) above the clip, reaction line on the clip; the house sound (original dark bed, or the bed alone for a silent look; vine boom on the main beat, a second on a two-beat exchange; \"FAHH\" on a comic action or across the loop; -12 LUFS).",
+      "spec": "analysis/cinevault-highlights/cinevault-highlights-style.md",
+      "renderedWith": "channel-shorts/tools/render_cinevault.py",
+      "outputs": [
+        "channel-shorts/reviews"
+      ],
+      "analysis": "analysis/cinevault-highlights"
+    },
+    {
+      "id": "asd-headers",
+      "name": "ASD Headers style",
+      "kind": "Celebrity Short",
+      "from": "House style (Cine Vault layout + ASD Mix header writing, in Poppins)",
+      "summary": "Celebrity moments, 6–8 s best moment: a two-sentence ASD Mix header (110–170 characters, no emoji) in Poppins Medium, flush left, with 2–4 key phrases in ASD yellow (#ffcd00); reaction line higher on the clip; the house sound (original dark bed, vine boom on the main beat, \"FAHH\" on a comic action, -12 LUFS); full ASD Mix titles and description.",
+      "spec": "analysis/asd-headers/asd-headers-style.md",
+      "renderedWith": "channel-shorts/tools/render_cinevault.py",
+      "outputs": [
+        "channel-shorts/reviews"
+      ],
+      "analysis": "analysis/asd-headers"
+    },
+    {
+      "id": "bossclips",
+      "name": "BossClips style",
+      "kind": "Celebrity Short",
+      "from": "House style (ASD Headers look + @bossclips001's cut and sound)",
+      "summary": "Same-day celebrity and cast moments from official TikTok and Instagram pages, cut to 6–8 s: the ASD Headers look raised 80 px (the clip at y 620 with the Poppins header right above it, ASD yellow key phrases, reaction line on the clip; spec style: bossclips); the BossClips mix (an upbeat CC BY track about 2 dB under the speech, 2–3 effects: the FAHH across the loop, a vine boom on the reveal, sometimes a 'wow'; -12 LUFS).",
+      "spec": "analysis/bossclips/bossclips-style.md",
+      "renderedWith": "channel-shorts/tools/render_cinevault.py",
+      "outputs": [
+        "channel-shorts/reviews"
+      ],
+      "analysis": "analysis/bossclips"
+    },
+    {
+      "id": "swiperadar",
+      "name": "SwipeRadar style",
+      "kind": "Post-card Short",
+      "from": "@swiperadar",
+      "summary": "A bold caption with orange highlights on top of a 6–8 s clip that starts on the action. The social-post header (avatar, name, @handle) and the drifting @handle watermark are added only with --branding (off by default).",
+      "spec": "analysis/swiperadar/REPORT.md",
+      "renderedWith": "channel-shorts/tools/make_short.py",
+      "outputs": [
+        "channel-shorts/out/shortmaker"
+      ],
+      "analysis": "analysis/swiperadar"
+    }
+  ]
+}

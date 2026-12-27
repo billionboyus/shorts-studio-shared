@@ -1,0 +1,113 @@
+ffmpeg version 8.1.1 Copyright (c) 2000-2026 the FFmpeg developers
+  built with Apple clang version 21.0.0 (clang-2100.0.123.102)
+  configuration: --prefix=/opt/homebrew/Cellar/ffmpeg/8.1.1 --enable-shared --enable-pthreads --enable-version3 --cc=clang --host-cflags= --host-ldflags= --enable-ffplay --enable-gpl --enable-libsvtav1 --enable-libopus --enable-libx264 --enable-libmp3lame --enable-libdav1d --enable-libvmaf --enable-libvpx --enable-libx265 --enable-openssl --enable-videotoolbox --enable-audiotoolbox --enable-neon
+  libavutil      60. 26.101 / 60. 26.101
+  libavcodec     62. 28.101 / 62. 28.101
+  libavformat    62. 12.101 / 62. 12.101
+  libavdevice    62.  3.101 / 62.  3.101
+  libavfilter    11. 14.101 / 11. 14.101
+  libswscale      9.  5.101 /  9.  5.101
+  libswresample   6.  3.101 /  6.  3.101
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'videos/1WPizDm-ipk.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomav01iso2mp41
+    encoder         : Lavf62.12.101
+  Duration: 00:00:05.97, start: 0.000000, bitrate: 915 kb/s
+  Stream #0:0[0x1](und): Video: av1 (libdav1d) (Main) (av01 / 0x31307661), yuv420p(tv, bt709), 608x1080 [SAR 1:1 DAR 76:135], 785 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : ISO Media file produced by Google Inc.
+  Stream #0:1[0x2](eng): Audio: opus (Opus / 0x7375704F), 48000 Hz, stereo, fltp, 126 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (av1 (libdav1d) -> wrapped_avframe (native))
+  Stream #0:1 -> #0:1 (opus (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+[Parsed_ebur128_0 @ 0xc82c11740] t: 0.100979   TARGET:-23 LUFS    M:-120.7 S:-120.7     I: -70.0 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 0.200979   TARGET:-23 LUFS    M:-120.7 S:-120.7     I: -70.0 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 0.300979   TARGET:-23 LUFS    M:-120.7 S:-120.7     I: -70.0 LUFS       LRA:   0.0 LU
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomav01iso2mp41
+    encoder         : Lavf62.12.101
+  Stream #0:0(und): Video: wrapped_avframe, yuv420p(tv, bt709, progressive), 608x1080 [SAR 1:1 DAR 76:135], q=2-31, 200 kb/s, 30 fps, 30 tbn (default)
+    Metadata:
+      encoder         : Lavc62.28.101 wrapped_avframe
+      handler_name    : ISO Media file produced by Google Inc.
+  Stream #0:1(eng): Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s (default)
+    Metadata:
+      encoder         : Lavc62.28.101 pcm_s16le
+      handler_name    : SoundHandler
+[Parsed_ebur128_0 @ 0xc82c11740] t: 0.400979   TARGET:-23 LUFS    M: -17.2 S:-120.7     I: -17.2 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 0.500979   TARGET:-23 LUFS    M: -17.8 S:-120.7     I: -17.5 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 0.600979   TARGET:-23 LUFS    M: -14.2 S:-120.7     I: -16.1 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 0.700979   TARGET:-23 LUFS    M: -14.2 S:-120.7     I: -15.5 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 0.800979   TARGET:-23 LUFS    M: -12.0 S:-120.7     I: -14.6 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 0.900979   TARGET:-23 LUFS    M: -12.3 S:-120.7     I: -14.1 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 1.000979   TARGET:-23 LUFS    M: -15.1 S:-120.7     I: -14.2 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 1.100979   TARGET:-23 LUFS    M: -15.2 S:-120.7     I: -14.3 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 1.200979   TARGET:-23 LUFS    M: -15.3 S:-120.7     I: -14.4 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 1.300979   TARGET:-23 LUFS    M: -15.3 S:-120.7     I: -14.5 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 1.400979   TARGET:-23 LUFS    M: -15.3 S:-120.7     I: -14.6 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 1.500979   TARGET:-23 LUFS    M: -15.5 S:-120.7     I: -14.6 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 1.600979   TARGET:-23 LUFS    M: -15.7 S:-120.7     I: -14.7 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 1.700979   TARGET:-23 LUFS    M: -14.8 S:-120.7     I: -14.7 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 1.800979   TARGET:-23 LUFS    M: -12.4 S:-120.7     I: -14.5 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 1.900979   TARGET:-23 LUFS    M: -12.0 S:-120.7     I: -14.3 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 2.000979   TARGET:-23 LUFS    M: -12.2 S:-120.7     I: -14.2 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 2.100979   TARGET:-23 LUFS    M: -12.0 S:-120.7     I: -14.0 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 2.200979   TARGET:-23 LUFS    M: -14.1 S:-120.7     I: -14.0 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 2.300979   TARGET:-23 LUFS    M: -14.5 S:-120.7     I: -14.0 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 2.400979   TARGET:-23 LUFS    M: -18.8 S:-120.7     I: -14.2 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 2.500979   TARGET:-23 LUFS    M: -22.9 S:-120.7     I: -14.3 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 2.600979   TARGET:-23 LUFS    M: -17.5 S:-120.7     I: -14.4 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 2.700979   TARGET:-23 LUFS    M: -15.2 S:-120.7     I: -14.5 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 2.800979   TARGET:-23 LUFS    M: -15.1 S:-120.7     I: -14.5 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 2.900979   TARGET:-23 LUFS    M: -15.4 S:-120.7     I: -14.5 LUFS       LRA:   0.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 3.000979   TARGET:-23 LUFS    M: -17.8 S: -14.9     I: -14.6 LUFS       LRA:  20.0 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 3.100979   TARGET:-23 LUFS    M: -26.8 S: -15.0     I: -14.6 LUFS       LRA:  20.1 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 3.200979   TARGET:-23 LUFS    M: -27.3 S: -15.1     I: -14.6 LUFS       LRA:  20.1 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 3.300979   TARGET:-23 LUFS    M: -14.0 S: -14.5     I: -14.6 LUFS       LRA:  20.4 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 3.400979   TARGET:-23 LUFS    M: -13.0 S: -14.3     I: -14.5 LUFS       LRA:   0.8 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 3.500979   TARGET:-23 LUFS    M: -12.4 S: -14.3     I: -14.4 LUFS       LRA:   0.8 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 3.600979   TARGET:-23 LUFS    M: -12.3 S: -14.8     I: -14.3 LUFS       LRA:   0.8 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 3.700979   TARGET:-23 LUFS    M: -16.4 S: -14.7     I: -14.4 LUFS       LRA:   0.8 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 3.800979   TARGET:-23 LUFS    M: -17.8 S: -15.1     I: -14.5 LUFS       LRA:   0.8 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 3.900979   TARGET:-23 LUFS    M: -15.5 S: -14.8     I: -14.5 LUFS       LRA:   0.8 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 4.000979   TARGET:-23 LUFS    M: -15.5 S: -14.8     I: -14.5 LUFS       LRA:   0.8 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 4.100979   TARGET:-23 LUFS    M: -16.0 S: -14.8     I: -14.6 LUFS       LRA:   0.8 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 4.200979   TARGET:-23 LUFS    M: -15.3 S: -15.1     I: -14.6 LUFS       LRA:   0.8 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 4.300979   TARGET:-23 LUFS    M: -19.4 S: -15.2     I: -14.7 LUFS       LRA:   0.8 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 4.400979   TARGET:-23 LUFS    M: -19.8 S: -15.2     I: -14.7 LUFS       LRA:   0.8 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 4.500979   TARGET:-23 LUFS    M: -19.8 S: -15.2     I: -14.8 LUFS       LRA:   0.8 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 4.600979   TARGET:-23 LUFS    M: -31.9 S: -15.7     I: -14.8 LUFS       LRA:   0.8 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 4.700979   TARGET:-23 LUFS    M: -24.2 S: -15.8     I: -14.9 LUFS       LRA:   1.3 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 4.800979   TARGET:-23 LUFS    M: -18.1 S: -16.1     I: -15.0 LUFS       LRA:   1.4 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 4.900979   TARGET:-23 LUFS    M: -16.2 S: -16.0     I: -15.0 LUFS       LRA:   1.7 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 5.000979   TARGET:-23 LUFS    M: -14.5 S: -16.2     I: -15.0 LUFS       LRA:   1.7 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 5.100979   TARGET:-23 LUFS    M: -14.4 S: -16.4     I: -15.0 LUFS       LRA:   1.9 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 5.200979   TARGET:-23 LUFS    M: -14.2 S: -16.1     I: -14.9 LUFS       LRA:   1.9 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 5.300979   TARGET:-23 LUFS    M: -13.6 S: -15.8     I: -14.9 LUFS       LRA:   1.9 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 5.400979   TARGET:-23 LUFS    M: -10.4 S: -14.7     I: -14.7 LUFS       LRA:   1.8 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 5.500979   TARGET:-23 LUFS    M:  -9.7 S: -14.4     I: -14.6 LUFS       LRA:   1.8 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 5.600979   TARGET:-23 LUFS    M:  -9.3 S: -14.2     I: -14.4 LUFS       LRA:   1.8 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 5.700979   TARGET:-23 LUFS    M:  -9.2 S: -14.2     I: -14.2 LUFS       LRA:   1.9 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 5.800979   TARGET:-23 LUFS    M: -10.9 S: -13.9     I: -14.1 LUFS       LRA:   1.9 LU
+[Parsed_ebur128_0 @ 0xc82c11740] t: 5.900979   TARGET:-23 LUFS    M: -11.3 S: -13.7     I: -14.0 LUFS       LRA:   2.2 LU
+[Parsed_ebur128_0 @ 0xc82c11740] Summary:
+
+  Integrated loudness:
+    I:         -14.0 LUFS
+    Threshold: -24.2 LUFS
+
+  Loudness range:
+    LRA:         2.2 LU
+    Threshold: -35.0 LUFS
+    LRA low:   -16.1 LUFS
+    LRA high:  -13.9 LUFS
+[out#0/null @ 0xc82c10a80] video:74KiB audio:1120KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=  178 fps=0.0 q=-0.0 Lsize=N/A time=00:00:05.93 bitrate=N/A speed= 102x elapsed=0:00:00.05    

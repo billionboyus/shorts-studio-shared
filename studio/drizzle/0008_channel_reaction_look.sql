@@ -1,0 +1,1 @@
+ALTER TABLE `channels` ADD `comment_look` text DEFAULT '' NOT NULL;

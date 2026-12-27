@@ -1,0 +1,33 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "studio",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": [
+        "--dir",
+        "studio",
+        "dev"
+      ],
+      "port": 5174
+    },
+    {
+      "name": "classic-studio",
+      "runtimeExecutable": "sh",
+      "runtimeArgs": [
+        "-c",
+        "exec node \"$HOME/Downloads/shortscontentcreator-codex/youtube_uploader/server.mjs\""
+      ],
+      "port": 4545
+    },
+    {
+      "name": "moments-dev",
+      "runtimeExecutable": "sh",
+      "runtimeArgs": [
+        "-c",
+        "exec pnpm --dir \"$HOME/Downloads/moments-auto-content-creator/hosted\" dev"
+      ],
+      "port": 5173
+    }
+  ]
+}

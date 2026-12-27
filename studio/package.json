@@ -1,0 +1,62 @@
+{
+  "name": "studio",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "next build && node scripts/container/package.mjs",
+    "start": "node .next/standalone/container.mjs",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/run-tests.mjs",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "node scripts/migrate.mjs",
+    "owner:set": "node scripts/owner.mjs",
+    "channels:import": "node scripts/import-channel-token.mjs",
+    "upload": "node scripts/upload.mjs",
+    "reschedule": "node scripts/reschedule.mjs",
+    "delete-upload": "node scripts/delete-upload.mjs"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.18.0",
+    "@node-rs/argon2": "^2.0.2",
+    "drizzle-orm": "0.45.2",
+    "lucide-react": "^1.70.0",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@neondatabase/serverless": "^1.2.2",
+    "@types/node": "22.19.19",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "drizzle-kit": "0.31.11",
+    "esbuild": "^0.28.2",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.4.6",
+    "prettier": "^3.10.1",
+    "typescript": "5.9.3"
+  },
+  "type": "module",
+  "packageManager": "pnpm@10.18.1",
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "sharp",
+      "unrs-resolver"
+    ],
+    "overrides": {
+      "@esbuild-kit/core-utils>esbuild": "0.28.2",
+      "minimatch@>=7 <11.0.1": "11.0.1"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+/**
+ * The app's name, words and colors. Pages, metadata and the logo read them from here, so the brand
+ * is defined once. The colors match the CSS variables in app/globals.css.
+ */
+export const brand = {
+  name: 'Channel Tracker',
+  title: 'Channel Tracker',
+  description: 'Your Shorts library, channels and uploads in one place.',
+  colors: {
+    primary: '#226654',
+    primaryForeground: '#ffffff',
+    primaryStrong: '#164d3f',
+    background: '#f5f6f2',
+    panel: '#ffffff',
+    sunken: '#edf0eb',
+    hover: '#edf3ee',
+    soft: '#e6f1ec',
+    border: '#dce2da',
+    borderStrong: '#c3cdc4',
+    text: '#293b32',
+    textStrong: '#172b22',
+    muted: '#576a60',
+    mutedStrong: '#43574b',
+    danger: '#dc2626',
+    dangerSoft: '#fef2f2',
+    warning: '#b45309',
+    warningSoft: '#fffbeb',
+    success: '#15803d',
+    successSoft: '#f0fdf4',
+    short: '#956343',
+    shortSoft: '#f7efe8',
+    sidebar: '#132d25',
+    sidebarHover: '#254239',
+    sidebarActive: '#315342',
+    sidebarText: '#dbe6df',
+    sidebarMuted: '#a2b8aa',
+    accent: '#c7e8a8',
+    accentInk: '#163c2d',
+  },
+} as const;
