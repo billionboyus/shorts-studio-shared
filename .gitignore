@@ -48,3 +48,7 @@ channel-shorts/sounds/music/*.wav
 *.info.json
 render.log
 channel-shorts/tools/.bin/
+
+# Channel details and notes (Studio writes them from its database) and each channel's used clips: local only
+channel-shorts/channels.json
+channel-shorts/used/*.json
